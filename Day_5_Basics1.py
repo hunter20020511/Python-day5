@@ -27,3 +27,4 @@ print(student_2)   #Mistake- Here loop was not needed, its checking the same thi
 if student_2["age"] >= 50:
     student_2["Citizen Type"] = "Senior Citizen"
 print(student_2)
+
