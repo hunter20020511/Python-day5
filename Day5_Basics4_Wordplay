@@ -1,0 +1,32 @@
+#Counting letters inside string
+name_1="Machhaa"
+counter_for_name_1={}
+for char in name_1:
+    counter_for_name_1[char]=counter_for_name_1.get(char,0)+1
+print(counter_for_name_1)
+
+
+
+#counting letters in a list
+name=["Naachikettt"]
+
+counter={}
+for char in name[0]: #Here by defining 0 I have accessed string inside the list
+    counter[char]=counter.get(char, 0)+ 1
+print(counter)
+
+#counting words in a string
+string_1="NK Orchid is a shit hole"
+split_1=string_1.split()
+counter_for_string_1={}
+for word in split_1:
+    counter_for_string_1[word]=counter_for_string_1.get(word,0)+1
+print(counter_for_string_1)
+
+#counting words in a list
+
+name_2=["Mercedes","Array","Nike","Puma","puma"]
+counter_for_name_2={}
+for char in name_2:
+    counter_for_name_2[char]=counter_for_name_2.get(char,0)+1
+print(counter_for_name_2)
